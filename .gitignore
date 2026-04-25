@@ -1,0 +1,18 @@
+# Это временные и служебные папки Unity — их НЕЛЬЗЯ добавлять в Git
+/Library/
+/Temp/
+/obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/.idea/
+/.vs/
+
+# Это файлы проектов Visual Studio — они генерируются автоматически
+/*.csproj
+/*.sln
+/.vsconfig
+
+# Папки с кешем пакетов
+/Packages/packages-lock.json
